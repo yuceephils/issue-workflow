@@ -1,9 +1,11 @@
 function hello(name = "World") {
-  return `Hello, ${name}!`;
+  const safe = String(name).trim() || "World";
+  return `Hello, ${safe}!`;
 }
 
 function goodbye(name = "World") {
-  return `Goodbye, ${name}!`
+  const safe = String(name).trim() || "World";
+  return `Goodbye, ${safe}!`
 }
 
 module.exports = { hello, goodbye };
